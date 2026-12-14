@@ -4,14 +4,14 @@
   "productId": "akc-sms",
   "channel": "staging",
   "enabled": true,
-  "version": "1.0.1.18",
+  "version": "1.0.1.19",
   "mandatory": true,
-  "releaseNotes": "수주 통합 일정표 월·분기 라디오 버튼, 단계·고객사·사업장·수량 및 수주일·HW·SW·검수·출하 일정 정렬. SMS 미서명 설치 파일입니다.",
-  "publishedAtUtc": "2026-11-27T01:36:47Z",
+  "releaseNotes": "Windows 다크 테마, 기본 글꼴 크기 14, 로그인 문구 변경, CS · 불합리·회의록 및 Task 연결. SMS 미서명 설치 파일입니다.",
+  "publishedAtUtc": "2026-12-14T00:28:16Z",
   "installer": {
-    "fileName": "AKC-SMS-Setup-1.0.1.18.exe",
-    "url": "https://github.com/AKC-SW-Team/AKC-Update/releases/download/akc-sms-v1.0.1.18/AKC-SMS-Setup-1.0.1.18.exe",
-    "size": 160134522,
-    "sha256": "dede7890882e8aab36831ea4e1077fce12085a3f7eaee0b3a9239cc74fdbabe7"
+    "fileName": "AKC-SMS-Setup-1.0.1.19.exe",
+    "url": "https://github.com/AKC-SW-Team/AKC-Update/releases/download/akc-sms-v1.0.1.19/AKC-SMS-Setup-1.0.1.19.exe",
+    "size": 160157987,
+    "sha256": "d4097cef92db266d4640250d5ec46a7e58e456c1cfec7a06ebab1f102847bb2f"
   }
 }
