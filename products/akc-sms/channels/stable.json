@@ -4,14 +4,14 @@
   "productId": "akc-sms",
   "channel": "stable",
   "enabled": true,
-  "version": "1.0.1.20",
+  "version": "1.0.1.21",
   "mandatory": true,
-  "releaseNotes": "Daily에서 작업 클릭 시 프로젝트와 말머리만 신규 등록 행에 반영하고, 로그인 창이 잘리는 문제를 수정했습니다. SMS 미서명 설치 파일입니다.",
-  "publishedAtUtc": "2026-12-15T02:59:47Z",
+  "releaseNotes": "회의록 참석자 관리와 관련 Task가 없는 회의록·CS 불합리 삭제 기능을 추가하고 본문을 상단에 맞췄습니다. SMS 미서명 설치 파일입니다.",
+  "publishedAtUtc": "2026-12-15T06:47:19Z",
   "installer": {
-    "fileName": "AKC-SMS-Setup-1.0.1.20.exe",
-    "url": "https://github.com/AKC-SW-Team/AKC-Update/releases/download/akc-sms-v1.0.1.20/AKC-SMS-Setup-1.0.1.20.exe",
-    "size": 160158234,
-    "sha256": "a974157e861d1778af0f1b1247f20f42a5c892453cc97a93a2d10c7b9cd08f3b"
+    "fileName": "AKC-SMS-Setup-1.0.1.21.exe",
+    "url": "https://github.com/AKC-SW-Team/AKC-Update/releases/download/akc-sms-v1.0.1.21/AKC-SMS-Setup-1.0.1.21.exe",
+    "size": 160162180,
+    "sha256": "68e388643d9c04fddf61fa79ed3957c541a234f24e1a0959b4bd7bd23d2e5bdd"
   }
 }
