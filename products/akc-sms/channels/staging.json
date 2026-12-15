@@ -4,14 +4,14 @@
   "productId": "akc-sms",
   "channel": "staging",
   "enabled": true,
-  "version": "1.0.1.19",
+  "version": "1.0.1.20",
   "mandatory": true,
-  "releaseNotes": "Windows 다크 테마, 기본 글꼴 크기 14, 로그인 문구 변경, CS · 불합리·회의록 및 Task 연결. SMS 미서명 설치 파일입니다.",
-  "publishedAtUtc": "2026-12-14T00:28:16Z",
+  "releaseNotes": "Daily에서 작업 클릭 시 프로젝트와 말머리만 신규 등록 행에 반영하고, 로그인 창이 잘리는 문제를 수정했습니다. SMS 미서명 설치 파일입니다.",
+  "publishedAtUtc": "2026-12-15T02:59:47Z",
   "installer": {
-    "fileName": "AKC-SMS-Setup-1.0.1.19.exe",
-    "url": "https://github.com/AKC-SW-Team/AKC-Update/releases/download/akc-sms-v1.0.1.19/AKC-SMS-Setup-1.0.1.19.exe",
-    "size": 160157987,
-    "sha256": "d4097cef92db266d4640250d5ec46a7e58e456c1cfec7a06ebab1f102847bb2f"
+    "fileName": "AKC-SMS-Setup-1.0.1.20.exe",
+    "url": "https://github.com/AKC-SW-Team/AKC-Update/releases/download/akc-sms-v1.0.1.20/AKC-SMS-Setup-1.0.1.20.exe",
+    "size": 160158234,
+    "sha256": "a974157e861d1778af0f1b1247f20f42a5c892453cc97a93a2d10c7b9cd08f3b"
   }
 }
