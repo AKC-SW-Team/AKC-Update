@@ -4,14 +4,14 @@
   "productId": "akc-sms",
   "channel": "stable",
   "enabled": true,
-  "version": "1.0.1.21",
+  "version": "1.0.1.22",
   "mandatory": true,
-  "releaseNotes": "회의록 참석자 관리와 관련 Task가 없는 회의록·CS 불합리 삭제 기능을 추가하고 본문을 상단에 맞췄습니다. SMS 미서명 설치 파일입니다.",
-  "publishedAtUtc": "2026-12-15T06:47:19Z",
+  "releaseNotes": "Trend에서 일별 잔건을 미시작·진행중 누적 막대로 보고 동료 최대 3명의 잔건 추이와 비교할 수 있습니다. SMS 미서명 설치 파일입니다.",
+  "publishedAtUtc": "2026-12-15T09:21:43Z",
   "installer": {
-    "fileName": "AKC-SMS-Setup-1.0.1.21.exe",
-    "url": "https://github.com/AKC-SW-Team/AKC-Update/releases/download/akc-sms-v1.0.1.21/AKC-SMS-Setup-1.0.1.21.exe",
-    "size": 160162180,
-    "sha256": "68e388643d9c04fddf61fa79ed3957c541a234f24e1a0959b4bd7bd23d2e5bdd"
+    "fileName": "AKC-SMS-Setup-1.0.1.22.exe",
+    "url": "https://github.com/AKC-SW-Team/AKC-Update/releases/download/akc-sms-v1.0.1.22/AKC-SMS-Setup-1.0.1.22.exe",
+    "size": 160171495,
+    "sha256": "6667bb8beb5784d485e4ff8a7d947346b3499285c7d6fcb68b4da345970d9b51"
   }
 }
