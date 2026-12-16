@@ -4,14 +4,14 @@
   "productId": "akc-sms",
   "channel": "stable",
   "enabled": true,
-  "version": "1.0.1.22",
+  "version": "1.0.1.23",
   "mandatory": true,
-  "releaseNotes": "Trend에서 일별 잔건을 미시작·진행중 누적 막대로 보고 동료 최대 3명의 잔건 추이와 비교할 수 있습니다. SMS 미서명 설치 파일입니다.",
-  "publishedAtUtc": "2026-12-15T09:21:43Z",
+  "releaseNotes": "Trend 아래 Daily Work Log에서 담당·참여 Task의 작업 시간과 실적을 기록하고 일일보고를 복사할 수 있습니다. SMS 미서명 설치 파일입니다.",
+  "publishedAtUtc": "2026-12-16T05:17:05Z",
   "installer": {
-    "fileName": "AKC-SMS-Setup-1.0.1.22.exe",
-    "url": "https://github.com/AKC-SW-Team/AKC-Update/releases/download/akc-sms-v1.0.1.22/AKC-SMS-Setup-1.0.1.22.exe",
-    "size": 160171495,
-    "sha256": "6667bb8beb5784d485e4ff8a7d947346b3499285c7d6fcb68b4da345970d9b51"
+    "fileName": "AKC-SMS-Setup-1.0.1.23.exe",
+    "url": "https://github.com/AKC-SW-Team/AKC-Update/releases/download/akc-sms-v1.0.1.23/AKC-SMS-Setup-1.0.1.23.exe",
+    "size": 160179756,
+    "sha256": "b7c0e84285f9b6250909e3803c22e4cb555f3383496e45207c10ceb3477fc3bf"
   }
 }
