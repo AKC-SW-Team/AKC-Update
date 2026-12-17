@@ -4,14 +4,14 @@
   "productId": "akc-sms",
   "channel": "stable",
   "enabled": true,
-  "version": "1.0.1.26",
+  "version": "1.0.1.27",
   "mandatory": true,
-  "releaseNotes": "보드 카드 미리보기와 메뉴 접기를 추가하고 작업 조회 및 시작 과정을 개선했습니다. 창 제목 표시줄과 Daily Work Log 메뉴 표시를 수정했습니다. SMS 미서명 설치 파일입니다.",
-  "publishedAtUtc": "2026-12-17T02:28:17Z",
+  "releaseNotes": "Daily Work Log에서 미시작·진행중 작업만 표시하고, 오늘 본인이 담당하는 Task의 진척률 반영을 기본으로 체크합니다. 마지막 창 크기와 최대화 상태를 기억합니다. SMS 미서명 설치 파일입니다.",
+  "publishedAtUtc": "2026-12-17T03:01:14Z",
   "installer": {
-    "fileName": "AKC-SMS-Setup-1.0.1.26.exe",
-    "url": "https://github.com/AKC-SW-Team/AKC-Update/releases/download/akc-sms-v1.0.1.26/AKC-SMS-Setup-1.0.1.26.exe",
-    "size": 160188830,
-    "sha256": "aa6bb9b04ba0e232064d0044c775644132a258a8a62c01cc1d1725cba783b79c"
+    "fileName": "AKC-SMS-Setup-1.0.1.27.exe",
+    "url": "https://github.com/AKC-SW-Team/AKC-Update/releases/download/akc-sms-v1.0.1.27/AKC-SMS-Setup-1.0.1.27.exe",
+    "size": 160189289,
+    "sha256": "ce9df6698133815f8503087e07ffb144d639a5d9a968bccb2fb4295b6a911d5f"
   }
 }
