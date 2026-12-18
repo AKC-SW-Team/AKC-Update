@@ -4,14 +4,14 @@
   "productId": "akc-sms",
   "channel": "stable",
   "enabled": true,
-  "version": "1.0.1.27",
+  "version": "1.0.1.28",
   "mandatory": true,
-  "releaseNotes": "Daily Work Log에서 미시작·진행중 작업만 표시하고, 오늘 본인이 담당하는 Task의 진척률 반영을 기본으로 체크합니다. 마지막 창 크기와 최대화 상태를 기억합니다. SMS 미서명 설치 파일입니다.",
-  "publishedAtUtc": "2026-12-17T03:01:14Z",
+  "releaseNotes": "회의록에 외부 참석자를 직접 입력하고 창을 닫지 않고 저장할 수 있습니다. 기록을 클릭하면 본문 아래에서 담당자와 납기를 지정해 F/up Task를 연속 등록할 수 있습니다. SMS 미서명 설치 파일입니다.",
+  "publishedAtUtc": "2026-12-18T07:46:43Z",
   "installer": {
-    "fileName": "AKC-SMS-Setup-1.0.1.27.exe",
-    "url": "https://github.com/AKC-SW-Team/AKC-Update/releases/download/akc-sms-v1.0.1.27/AKC-SMS-Setup-1.0.1.27.exe",
-    "size": 160189289,
-    "sha256": "ce9df6698133815f8503087e07ffb144d639a5d9a968bccb2fb4295b6a911d5f"
+    "fileName": "AKC-SMS-Setup-1.0.1.28.exe",
+    "url": "https://github.com/AKC-SW-Team/AKC-Update/releases/download/akc-sms-v1.0.1.28/AKC-SMS-Setup-1.0.1.28.exe",
+    "size": 160193328,
+    "sha256": "6d1e2e03d09855b41c9d0f5ade2353989455cb451cffb9bc06ed263217a60db7"
   }
 }
