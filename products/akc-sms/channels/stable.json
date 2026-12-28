@@ -4,14 +4,14 @@
   "productId": "akc-sms",
   "channel": "stable",
   "enabled": true,
-  "version": "1.0.1.28",
+  "version": "1.0.1.29",
   "mandatory": true,
-  "releaseNotes": "회의록에 외부 참석자를 직접 입력하고 창을 닫지 않고 저장할 수 있습니다. 기록을 클릭하면 본문 아래에서 담당자와 납기를 지정해 F/up Task를 연속 등록할 수 있습니다. SMS 미서명 설치 파일입니다.",
-  "publishedAtUtc": "2026-12-18T07:46:43Z",
+  "releaseNotes": "시작 화면에 '오늘 할 일'을 추가했습니다. 할 일을 등록해 관련 Task와 목표 진척률을 연결하고 결과, 시간, 기록을 관리합니다. 회의록에 관련 프로젝트를 연결하고 검색할 수 있습니다. SMS 미서명 설치 파일입니다.",
+  "publishedAtUtc": "2026-12-28T06:55:24Z",
   "installer": {
-    "fileName": "AKC-SMS-Setup-1.0.1.28.exe",
-    "url": "https://github.com/AKC-SW-Team/AKC-Update/releases/download/akc-sms-v1.0.1.28/AKC-SMS-Setup-1.0.1.28.exe",
-    "size": 160193328,
-    "sha256": "6d1e2e03d09855b41c9d0f5ade2353989455cb451cffb9bc06ed263217a60db7"
+    "fileName": "AKC-SMS-Setup-1.0.1.29.exe",
+    "url": "https://github.com/AKC-SW-Team/AKC-Update/releases/download/akc-sms-v1.0.1.29/AKC-SMS-Setup-1.0.1.29.exe",
+    "size": 160232423,
+    "sha256": "42fde36c497b993015bb31c7cfda82547d746bddcf0766088dd344cabd4b33a1"
   }
 }
