@@ -4,14 +4,14 @@
   "productId": "akc-sms",
   "channel": "stable",
   "enabled": true,
-  "version": "1.0.1.30",
+  "version": "1.0.1.31",
   "mandatory": true,
-  "releaseNotes": "지난 할 일 확인 오류 수정, 새 Task 바로 등록과 결과 해제 추가",
-  "publishedAtUtc": "2026-12-29T01:58:55Z",
+  "releaseNotes": "오늘 할 일에 지금 반영 버튼 추가, 목록 화면 확대",
+  "publishedAtUtc": "2026-12-30T02:28:25Z",
   "installer": {
-    "fileName": "AKC-SMS-Setup-1.0.1.30.exe",
-    "url": "https://github.com/AKC-SW-Team/AKC-Update/releases/download/akc-sms-v1.0.1.30/AKC-SMS-Setup-1.0.1.30.exe",
-    "size": 160262153,
-    "sha256": "ce1b89e0e0016e1af1edc4db9648a8249f8471ef3f26453c44f97fb81533457a"
+    "fileName": "AKC-SMS-Setup-1.0.1.31.exe",
+    "url": "https://github.com/AKC-SW-Team/AKC-Update/releases/download/akc-sms-v1.0.1.31/AKC-SMS-Setup-1.0.1.31.exe",
+    "size": 160266315,
+    "sha256": "54f7cb94cac2dd6e50a86f672365ef2a28bcf8d1cf594001b7467dc8dcc18b4e"
   }
 }
